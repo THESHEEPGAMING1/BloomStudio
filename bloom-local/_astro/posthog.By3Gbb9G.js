@@ -1,0 +1,1 @@
+function p(o,t,c){if(c){globalThis.window?.posthog?.capture(o,t,c);return}globalThis.window?.posthog?.capture(o,t)}function a(o,t){globalThis.window?.posthog?.captureException(o,t)}const i={capture:p,captureException:a};export{i as p};
